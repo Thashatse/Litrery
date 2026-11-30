@@ -1,16 +1,15 @@
+import Combine
+import CoreData
 import SwiftUI
 
 struct MainListView: View {
     let store: VehicleStore
-    /// Set when the store is backed by a Keychain key the user can clear (e.g. to
-    /// paste a rotated one). Nil hides the menu.
-    var onForgetKey: (() -> Void)?
     @State private var viewModel: MainListViewModel
     @State private var isPresentingAddVehicle = false
+    @Environment(\.scenePhase) private var scenePhase
 
-    init(store: VehicleStore, onForgetKey: (() -> Void)? = nil) {
+    init(store: VehicleStore) {
         self.store = store
-        self.onForgetKey = onForgetKey
         _viewModel = State(initialValue: MainListViewModel(store: store))
     }
 
@@ -20,18 +19,27 @@ struct MainListView: View {
                 if viewModel.isLoading && viewModel.vehicles.isEmpty {
                     ProgressView()
                 } else if viewModel.vehicles.isEmpty {
-                    ContentUnavailableView(
-                        "No Vehicles Yet",
-                        systemImage: "car.fill",
-                        description: Text("Add your first vehicle to start tracking fill-ups.")
-                    )
-                } else {
-                    List(viewModel.vehicles) { vehicle in
-                        NavigationLink(value: vehicle) {
-                            VehicleRow(vehicle: vehicle)
-                        }
+                    ContentUnavailableView {
+                        Label("No Vehicles Yet", systemImage: "car.fill")
+                    } description: {
+                        Text("Add your first vehicle to start tracking fill-ups.")
+                    } actions: {
+                        Button("Add Vehicle") { isPresentingAddVehicle = true }
+                            .buttonStyle(.borderedProminent)
                     }
-                    .listStyle(.plain)
+                } else {
+                    ScrollView {
+                        LazyVStack(spacing: 20) {
+                            ForEach(viewModel.vehicles) { vehicle in
+                                NavigationLink(value: vehicle) {
+                                    VehicleCard(vehicle: vehicle)
+                                }
+                                .buttonStyle(.plain)
+                            }
+                        }
+                        .padding(.horizontal, 16)
+                        .padding(.vertical, 8)
+                    }
                 }
             }
             .navigationTitle("My Vehicles")
@@ -39,17 +47,6 @@ struct MainListView: View {
                 VehicleDetailView(viewModel: VehicleDetailViewModel(vehicle: vehicle, store: store))
             }
             .toolbar {
-                if let onForgetKey {
-                    ToolbarItem(placement: .topBarLeading) {
-                        Menu {
-                            Button(role: .destructive, action: onForgetKey) {
-                                Label("Forget Database Key", systemImage: "key")
-                            }
-                        } label: {
-                            Label("Settings", systemImage: "ellipsis.circle")
-                        }
-                    }
-                }
                 ToolbarItem(placement: .primaryAction) {
                     Button {
                         isPresentingAddVehicle = true
@@ -82,24 +79,14 @@ struct MainListView: View {
             .refreshable {
                 await viewModel.loadVehicles()
             }
+            // Pick up changes iCloud brought in from another device.
+            .onReceive(NotificationCenter.default.publisher(for: .NSPersistentStoreRemoteChange).debounce(for: .seconds(1), scheduler: RunLoop.main)) { _ in
+                Task { await viewModel.loadVehicles() }
+            }
+            .onChange(of: scenePhase) { _, phase in
+                if phase == .active { Task { await viewModel.loadVehicles() } }
+            }
         }
-    }
-}
-
-private struct VehicleRow: View {
-    let vehicle: Vehicle
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(vehicle.make)
-                .font(.system(size: 14))
-            Text(vehicle.model)
-                .font(.system(size: 18, weight: .bold))
-            Text(vehicle.year)
-                .font(.system(size: 12))
-                .foregroundStyle(.secondary)
-        }
-        .padding(.vertical, 4)
     }
 }
 

@@ -7,32 +7,46 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		002F3103473F6858B8441CDF /* CosmosKeyEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8569DF2C5DE7A35EA5513DE6 /* CosmosKeyEntryView.swift */; };
 		0B7DD0E30D6C61A6B5D60EB7 /* CosmosCredentials.swift in Sources */ = {isa = PBXBuildFile; fileRef = A360A1C08E8651FB7298D1DD /* CosmosCredentials.swift */; };
 		0CF298F987D904470C3C2492 /* AddFuelLogViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 163434268EF18371497764B1 /* AddFuelLogViewModelTests.swift */; };
+		13CEBB1F08AE3422AB9799F0 /* LicenceReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DE9277B6F7E074AD642A832 /* LicenceReminderScheduler.swift */; };
 		207C055EF8DFFDF7D7F9795A /* StatTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54A7A90E451EA9BF1C56537 /* StatTile.swift */; };
 		28A756E80CBDEE276BB54901 /* MainListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286BC9E40A91834EA6B4459F /* MainListViewModel.swift */; };
 		3C80C7C2273070F8E0FE0919 /* MainListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A242DF3230C33D0319B169A /* MainListView.swift */; };
+		446ED70C6F1A82D6BC47E2A1 /* VehicleReportsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6755E09C71DE465C8A703AF /* VehicleReportsTests.swift */; };
+		4A1003405ABFB36F2B8D8FEB /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AEACAB7DA4D04B728A35E69 /* DashboardView.swift */; };
 		4AC076934DE54DE554F623F9 /* LitreryiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C8FFB098CEBFCEE9AD8FD6 /* LitreryiOSApp.swift */; };
 		54F159B87968F5F98043B30C /* FuelLogRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B14FC9E40B4039EF56A379D3 /* FuelLogRow.swift */; };
 		552B0C73DA80327E0C0F0AAA /* LabeledTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13FC3DF003B05EF47CA1B27E /* LabeledTextField.swift */; };
+		5EB5879417EC1FF707860081 /* MoveToICloudView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A3AC1C298C52990696A32E /* MoveToICloudView.swift */; };
 		64EF3E750D66BD79F8DBAB2A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 475FA94AE769D00A02A70AA3 /* Assets.xcassets */; };
+		6FAAC159F374D52DB51A21F5 /* VehicleRecords.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27918E8646EAE7A762717B14 /* VehicleRecords.swift */; };
 		7013687DAB11B904B87D4B8A /* MockVehicleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E9BE52ED75A6B329FB3B390 /* MockVehicleStore.swift */; };
+		79B47660713BB69AB7D2F74D /* VehicleReports.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A2CF4128F98DDAC81AA0628 /* VehicleReports.swift */; };
 		867CECA432628C8D4616E335 /* CosmosAuthSigner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AF2700DC85380B435C854D /* CosmosAuthSigner.swift */; };
 		9262CE7686E211F93D352597 /* LabeledNumberField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B6F06FBF3B689EC76C0AF00 /* LabeledNumberField.swift */; };
+		96A26678AD0890B366CEBC0C /* MoveToICloud.swift in Sources */ = {isa = PBXBuildFile; fileRef = 512CDE0076081C4035CD1BAA /* MoveToICloud.swift */; };
 		9FED8494349BEFF118BDDC7F /* CosmosVehicleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189D4B60D7001074E7335D26 /* CosmosVehicleStore.swift */; };
 		A7CA590179410D9F79A02B4A /* AddFuelLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DE90CFA77E51BC331EF1E7 /* AddFuelLogView.swift */; };
+		ABE7D1CF07A2D1EF5B0A257A /* VehicleCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9418ACEE06AF5255C80E26D5 /* VehicleCard.swift */; };
 		AD77D869F9D720D1E5FA7BAF /* Vehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCAFD1433DA4C7D482A3A9B3 /* Vehicle.swift */; };
 		AE494C08C2778A0E284F7E2B /* AddFuelLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B2F6867F473AD6EC64C116 /* AddFuelLogViewModel.swift */; };
+		B0C4D6585A67C115A984571B /* LicenceStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3DC7255F9DC82B56730DE70 /* LicenceStatus.swift */; };
 		B14E9640C31633CC3A5D89F7 /* VehicleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 022BE7A1E6D8DCB4C8177390 /* VehicleDetailView.swift */; };
+		B1A09ED21BEE23CEF341ACDC /* VehiclePhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC122C201E5347A4914A49A2 /* VehiclePhotoView.swift */; };
 		BABF4FF9EA2BF9C932A59CC4 /* CosmosAuthSignerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE183865B487C9D3DE3494AF /* CosmosAuthSignerTests.swift */; };
 		BD612A5EE13E2BA10F2A6857 /* AddVehicleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FCFCA281E569F9866523A5 /* AddVehicleView.swift */; };
 		BF3A430CA8E6574964BFECDD /* FuelLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5B554FD4E5902253949A7F /* FuelLog.swift */; };
 		C0EDF094DB6C6F9132BDB0E9 /* AddVehicleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3444425A7EDC94087AE3FB79 /* AddVehicleViewModel.swift */; };
+		C1A157FA753B0307303DF561 /* ICloudMoveTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9987C47D71B155B49CE8E21A /* ICloudMoveTests.swift */; };
+		D0A82BA5149AF83AFF88D1B3 /* LicenceReminderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA36BF8C337D8A4FC7FBB7C3 /* LicenceReminderTests.swift */; };
 		D8470D0F4CAE402B935CD882 /* VehicleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DD90BD950ACF010F009AE7C /* VehicleStore.swift */; };
+		DF99EEB27771D726D86B1EF7 /* FillUpsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B566A269C3563982F13ECB46 /* FillUpsListView.swift */; };
+		E3ED4C15790E56CAA86E3F01 /* CloudVehicleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2BCAD99680A099ACD479D5 /* CloudVehicleStore.swift */; };
 		EB7E301026E02BD031DE81B3 /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B2D42A18AD8B80EAF297FA /* DateFormatting.swift */; };
 		ED4313FC07725F5F787E5AF6 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6807EC14D7ECCF50EC3C052 /* KeychainService.swift */; };
 		EEA66BB0F271C45E69BF9FAD /* VehicleDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7F02B19A7BB786EFAE0B74 /* VehicleDetailViewModel.swift */; };
+		F1E7ABAC4FB3C9DA695DBCE6 /* ImageDownscaler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 914607D37449AA52C7423110 /* ImageDownscaler.swift */; };
 		F68A63C85CCEA8D773FB3D35 /* CosmosTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECF58C31290E14FFF8552467 /* CosmosTypes.swift */; };
 /* End PBXBuildFile section */
 
@@ -53,31 +67,46 @@
 		15FB4DD3A54F3B83153F4941 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		163434268EF18371497764B1 /* AddFuelLogViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFuelLogViewModelTests.swift; sourceTree = "<group>"; };
 		189D4B60D7001074E7335D26 /* CosmosVehicleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmosVehicleStore.swift; sourceTree = "<group>"; };
+		27918E8646EAE7A762717B14 /* VehicleRecords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleRecords.swift; sourceTree = "<group>"; };
 		286BC9E40A91834EA6B4459F /* MainListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainListViewModel.swift; sourceTree = "<group>"; };
 		2A242DF3230C33D0319B169A /* MainListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainListView.swift; sourceTree = "<group>"; };
+		2A2CF4128F98DDAC81AA0628 /* VehicleReports.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleReports.swift; sourceTree = "<group>"; };
 		2A5B554FD4E5902253949A7F /* FuelLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelLog.swift; sourceTree = "<group>"; };
 		2B6F06FBF3B689EC76C0AF00 /* LabeledNumberField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabeledNumberField.swift; sourceTree = "<group>"; };
 		3444425A7EDC94087AE3FB79 /* AddVehicleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVehicleViewModel.swift; sourceTree = "<group>"; };
 		3B7F02B19A7BB786EFAE0B74 /* VehicleDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDetailViewModel.swift; sourceTree = "<group>"; };
 		3E9BE52ED75A6B329FB3B390 /* MockVehicleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockVehicleStore.swift; sourceTree = "<group>"; };
 		475FA94AE769D00A02A70AA3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		512CDE0076081C4035CD1BAA /* MoveToICloud.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoveToICloud.swift; sourceTree = "<group>"; };
+		5DE9277B6F7E074AD642A832 /* LicenceReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenceReminderScheduler.swift; sourceTree = "<group>"; };
 		64B2F6867F473AD6EC64C116 /* AddFuelLogViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFuelLogViewModel.swift; sourceTree = "<group>"; };
 		669E97A8034951A81E340119 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
 		6DD90BD950ACF010F009AE7C /* VehicleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleStore.swift; sourceTree = "<group>"; };
 		74C8FFB098CEBFCEE9AD8FD6 /* LitreryiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LitreryiOSApp.swift; sourceTree = "<group>"; };
 		77DE90CFA77E51BC331EF1E7 /* AddFuelLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFuelLogView.swift; sourceTree = "<group>"; };
-		8569DF2C5DE7A35EA5513DE6 /* CosmosKeyEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmosKeyEntryView.swift; sourceTree = "<group>"; };
+		914607D37449AA52C7423110 /* ImageDownscaler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageDownscaler.swift; sourceTree = "<group>"; };
+		91B057BBA5748A9BFDBDE8A3 /* LitreryiOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LitreryiOS.entitlements; sourceTree = "<group>"; };
+		9418ACEE06AF5255C80E26D5 /* VehicleCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleCard.swift; sourceTree = "<group>"; };
+		9987C47D71B155B49CE8E21A /* ICloudMoveTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICloudMoveTests.swift; sourceTree = "<group>"; };
+		9AEACAB7DA4D04B728A35E69 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		A360A1C08E8651FB7298D1DD /* CosmosCredentials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmosCredentials.swift; sourceTree = "<group>"; };
 		B14FC9E40B4039EF56A379D3 /* FuelLogRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelLogRow.swift; sourceTree = "<group>"; };
+		B566A269C3563982F13ECB46 /* FillUpsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FillUpsListView.swift; sourceTree = "<group>"; };
 		B6C110A3C53B6728DA70F24D /* LitreryiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LitreryiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C0FCFCA281E569F9866523A5 /* AddVehicleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVehicleView.swift; sourceTree = "<group>"; };
 		C2FB50D42DFDFF067BF17408 /* LitreryiOSTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LitreryiOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C3DC7255F9DC82B56730DE70 /* LicenceStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenceStatus.swift; sourceTree = "<group>"; };
+		C4A3AC1C298C52990696A32E /* MoveToICloudView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoveToICloudView.swift; sourceTree = "<group>"; };
 		C6807EC14D7ECCF50EC3C052 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
 		CE183865B487C9D3DE3494AF /* CosmosAuthSignerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmosAuthSignerTests.swift; sourceTree = "<group>"; };
+		DA2BCAD99680A099ACD479D5 /* CloudVehicleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudVehicleStore.swift; sourceTree = "<group>"; };
 		DCAFD1433DA4C7D482A3A9B3 /* Vehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vehicle.swift; sourceTree = "<group>"; };
 		E54A7A90E451EA9BF1C56537 /* StatTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatTile.swift; sourceTree = "<group>"; };
+		E6755E09C71DE465C8A703AF /* VehicleReportsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleReportsTests.swift; sourceTree = "<group>"; };
+		EC122C201E5347A4914A49A2 /* VehiclePhotoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehiclePhotoView.swift; sourceTree = "<group>"; };
 		ECF58C31290E14FFF8552467 /* CosmosTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmosTypes.swift; sourceTree = "<group>"; };
 		F5AF2700DC85380B435C854D /* CosmosAuthSigner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmosAuthSigner.swift; sourceTree = "<group>"; };
+		FA36BF8C337D8A4FC7FBB7C3 /* LicenceReminderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenceReminderTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -88,6 +117,7 @@
 				ECF58C31290E14FFF8552467 /* CosmosTypes.swift */,
 				189D4B60D7001074E7335D26 /* CosmosVehicleStore.swift */,
 				C6807EC14D7ECCF50EC3C052 /* KeychainService.swift */,
+				5DE9277B6F7E074AD642A832 /* LicenceReminderScheduler.swift */,
 				3E9BE52ED75A6B329FB3B390 /* MockVehicleStore.swift */,
 				6DD90BD950ACF010F009AE7C /* VehicleStore.swift */,
 			);
@@ -117,6 +147,9 @@
 			children = (
 				163434268EF18371497764B1 /* AddFuelLogViewModelTests.swift */,
 				CE183865B487C9D3DE3494AF /* CosmosAuthSignerTests.swift */,
+				9987C47D71B155B49CE8E21A /* ICloudMoveTests.swift */,
+				FA36BF8C337D8A4FC7FBB7C3 /* LicenceReminderTests.swift */,
+				E6755E09C71DE465C8A703AF /* VehicleReportsTests.swift */,
 			);
 			path = LitreryiOSTests;
 			sourceTree = "<group>";
@@ -137,6 +170,8 @@
 				2B6F06FBF3B689EC76C0AF00 /* LabeledNumberField.swift */,
 				13FC3DF003B05EF47CA1B27E /* LabeledTextField.swift */,
 				E54A7A90E451EA9BF1C56537 /* StatTile.swift */,
+				9418ACEE06AF5255C80E26D5 /* VehicleCard.swift */,
+				EC122C201E5347A4914A49A2 /* VehiclePhotoView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -146,10 +181,12 @@
 			children = (
 				475FA94AE769D00A02A70AA3 /* Assets.xcassets */,
 				15FB4DD3A54F3B83153F4941 /* Info.plist */,
+				91B057BBA5748A9BFDBDE8A3 /* LitreryiOS.entitlements */,
 				74C8FFB098CEBFCEE9AD8FD6 /* LitreryiOSApp.swift */,
 				75FD5B93C76424308EB50BC0 /* Components */,
 				BBF4F76F05449B0123298F47 /* Helpers */,
 				73601BD1D8EC8524C57DA08A /* Models */,
+				F6A57DA5677F2381D863E8A6 /* Persistence */,
 				0C2236EDAA2243DD7B8FD02E /* Services */,
 				D060688D4BB75F83E008DE36 /* ViewModels */,
 				D5AA1B791F80D996AE2CD82D /* Views */,
@@ -162,6 +199,8 @@
 			children = (
 				A360A1C08E8651FB7298D1DD /* CosmosCredentials.swift */,
 				13B2D42A18AD8B80EAF297FA /* DateFormatting.swift */,
+				914607D37449AA52C7423110 /* ImageDownscaler.swift */,
+				C3DC7255F9DC82B56730DE70 /* LicenceStatus.swift */,
 			);
 			path = Helpers;
 			sourceTree = "<group>";
@@ -183,6 +222,7 @@
 				3444425A7EDC94087AE3FB79 /* AddVehicleViewModel.swift */,
 				286BC9E40A91834EA6B4459F /* MainListViewModel.swift */,
 				3B7F02B19A7BB786EFAE0B74 /* VehicleDetailViewModel.swift */,
+				2A2CF4128F98DDAC81AA0628 /* VehicleReports.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -192,11 +232,23 @@
 			children = (
 				77DE90CFA77E51BC331EF1E7 /* AddFuelLogView.swift */,
 				C0FCFCA281E569F9866523A5 /* AddVehicleView.swift */,
-				8569DF2C5DE7A35EA5513DE6 /* CosmosKeyEntryView.swift */,
+				9AEACAB7DA4D04B728A35E69 /* DashboardView.swift */,
+				B566A269C3563982F13ECB46 /* FillUpsListView.swift */,
 				2A242DF3230C33D0319B169A /* MainListView.swift */,
+				C4A3AC1C298C52990696A32E /* MoveToICloudView.swift */,
 				022BE7A1E6D8DCB4C8177390 /* VehicleDetailView.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		F6A57DA5677F2381D863E8A6 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				DA2BCAD99680A099ACD479D5 /* CloudVehicleStore.swift */,
+				512CDE0076081C4035CD1BAA /* MoveToICloud.swift */,
+				27918E8646EAE7A762717B14 /* VehicleRecords.swift */,
+			);
+			path = Persistence;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -245,7 +297,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					42119B684C9CCB445CB93635 = {
 						DevelopmentTeam = LVYVPFFJYC;
@@ -295,6 +347,9 @@
 			files = (
 				0CF298F987D904470C3C2492 /* AddFuelLogViewModelTests.swift in Sources */,
 				BABF4FF9EA2BF9C932A59CC4 /* CosmosAuthSignerTests.swift in Sources */,
+				C1A157FA753B0307303DF561 /* ICloudMoveTests.swift in Sources */,
+				D0A82BA5149AF83AFF88D1B3 /* LicenceReminderTests.swift in Sources */,
+				446ED70C6F1A82D6BC47E2A1 /* VehicleReportsTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -306,25 +361,36 @@
 				AE494C08C2778A0E284F7E2B /* AddFuelLogViewModel.swift in Sources */,
 				BD612A5EE13E2BA10F2A6857 /* AddVehicleView.swift in Sources */,
 				C0EDF094DB6C6F9132BDB0E9 /* AddVehicleViewModel.swift in Sources */,
+				E3ED4C15790E56CAA86E3F01 /* CloudVehicleStore.swift in Sources */,
 				867CECA432628C8D4616E335 /* CosmosAuthSigner.swift in Sources */,
 				0B7DD0E30D6C61A6B5D60EB7 /* CosmosCredentials.swift in Sources */,
-				002F3103473F6858B8441CDF /* CosmosKeyEntryView.swift in Sources */,
 				F68A63C85CCEA8D773FB3D35 /* CosmosTypes.swift in Sources */,
 				9FED8494349BEFF118BDDC7F /* CosmosVehicleStore.swift in Sources */,
+				4A1003405ABFB36F2B8D8FEB /* DashboardView.swift in Sources */,
 				EB7E301026E02BD031DE81B3 /* DateFormatting.swift in Sources */,
+				DF99EEB27771D726D86B1EF7 /* FillUpsListView.swift in Sources */,
 				BF3A430CA8E6574964BFECDD /* FuelLog.swift in Sources */,
 				54F159B87968F5F98043B30C /* FuelLogRow.swift in Sources */,
+				F1E7ABAC4FB3C9DA695DBCE6 /* ImageDownscaler.swift in Sources */,
 				ED4313FC07725F5F787E5AF6 /* KeychainService.swift in Sources */,
 				9262CE7686E211F93D352597 /* LabeledNumberField.swift in Sources */,
 				552B0C73DA80327E0C0F0AAA /* LabeledTextField.swift in Sources */,
+				13CEBB1F08AE3422AB9799F0 /* LicenceReminderScheduler.swift in Sources */,
+				B0C4D6585A67C115A984571B /* LicenceStatus.swift in Sources */,
 				4AC076934DE54DE554F623F9 /* LitreryiOSApp.swift in Sources */,
 				3C80C7C2273070F8E0FE0919 /* MainListView.swift in Sources */,
 				28A756E80CBDEE276BB54901 /* MainListViewModel.swift in Sources */,
 				7013687DAB11B904B87D4B8A /* MockVehicleStore.swift in Sources */,
+				96A26678AD0890B366CEBC0C /* MoveToICloud.swift in Sources */,
+				5EB5879417EC1FF707860081 /* MoveToICloudView.swift in Sources */,
 				207C055EF8DFFDF7D7F9795A /* StatTile.swift in Sources */,
 				AD77D869F9D720D1E5FA7BAF /* Vehicle.swift in Sources */,
+				ABE7D1CF07A2D1EF5B0A257A /* VehicleCard.swift in Sources */,
 				B14E9640C31633CC3A5D89F7 /* VehicleDetailView.swift in Sources */,
 				EEA66BB0F271C45E69BF9FAD /* VehicleDetailViewModel.swift in Sources */,
+				B1A09ED21BEE23CEF341ACDC /* VehiclePhotoView.swift in Sources */,
+				6FAAC159F374D52DB51A21F5 /* VehicleRecords.swift in Sources */,
+				79B47660713BB69AB7D2F74D /* VehicleReports.swift in Sources */,
 				D8470D0F4CAE402B935CD882 /* VehicleStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -365,6 +431,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LitreryiOS/LitreryiOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -389,9 +456,10 @@
 			baseConfigurationReference = 669E97A8034951A81E340119 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -419,10 +487,12 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
@@ -437,11 +507,13 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -453,9 +525,10 @@
 			baseConfigurationReference = 669E97A8034951A81E340119 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -483,10 +556,12 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -495,10 +570,12 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
@@ -530,6 +607,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LitreryiOS/LitreryiOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;

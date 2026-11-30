@@ -1,12 +1,12 @@
 import Foundation
 
-/// Where the app gets its Cosmos connection details at runtime.
+/// Cosmos connection details, now only needed for the one-time move to iCloud.
 ///
 /// - The endpoint is baked in at build time (Info.plist ← the gitignored
 ///   `Config/Secrets.xcconfig`). It names the account but grants no access on its own.
-/// - The primary key is never compiled in. `CosmosKeyEntryView` asks for it once and
-///   it lives only in this device's Keychain, so a build that leaves this machine
-///   (TestFlight, App Store) carries no database credentials.
+/// - The primary key is never compiled in. Older versions of the app saved it in
+///   this device's Keychain; `MoveToICloudView` uses it if present and forgets it
+///   once the move succeeds.
 enum CosmosCredentials {
     /// Unchanged from the old seed-based flow so existing installs keep their key.
     private static let keychainKey = "cosmosMasterKey"
@@ -20,10 +20,6 @@ enum CosmosCredentials {
     static func masterKey() -> String? {
         guard let key = try? KeychainService().get(keychainKey), !key.isEmpty else { return nil }
         return key
-    }
-
-    static func saveMasterKey(_ key: String) throws {
-        try KeychainService().set(key, for: keychainKey)
     }
 
     static func forgetMasterKey() {

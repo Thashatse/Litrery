@@ -57,6 +57,26 @@ final class MockVehicleStore: VehicleStore, @unchecked Sendable {
                     costZar: 531.98, lPer100Km: 6.81, barsRemaining: 3, notes: nil),
         ]
 
-        return [noLogs, oneLog, manyLogs]
+        manyLogs.licenceExpiry = now.addingTimeInterval(20 * day)
+
+        // Fourteen months of weekly-ish fill-ups so the Dashboard charts have
+        // something to draw. Deterministic, so previews don't jump around.
+        var longHistory = Vehicle()
+        longHistory.make = "Toyota"; longHistory.model = "Etios"; longHistory.year = "2018"
+        longHistory.color = "Silver"; longHistory.registrationNumber = "CA 444-444"
+        longHistory.vehicleIdentificationNumber = "VIN-LONGHISTORY"; longHistory.odometer = 121_850
+        longHistory.licenceExpiry = now.addingTimeInterval(140 * day)
+        longHistory.logs = (0..<42).map { i in
+            let wobble = Double((i * 37) % 11) / 10        // 0.0 – 1.0
+            let km = 360 + Double((i * 53) % 90)
+            let lPer100 = 6.4 + wobble
+            let litres = (km * lPer100 / 100 * 100).rounded() / 100
+            let pricePerLitre = 21.2 + Double(i) * 0.045 + Double((i * 7) % 5) * 0.12
+            return FuelLog(date: now.addingTimeInterval(-Double(i) * 10.3 * day), kilometresDriven: km, litres: litres,
+                           costZar: (litres * pricePerLitre * 100).rounded() / 100, lPer100Km: (lPer100 * 100).rounded() / 100,
+                           barsRemaining: (i % 4) + 1, notes: nil)
+        }
+
+        return [noLogs, oneLog, manyLogs, longHistory]
     }
 }
