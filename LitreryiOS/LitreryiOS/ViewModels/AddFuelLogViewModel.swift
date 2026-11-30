@@ -97,6 +97,11 @@ final class AddFuelLogViewModel {
         // nothing has touched `vehicle` or the parent screen's state.
         var updated = vehicle
         updated.logs.append(log)
+        // The trip km since the last fill-up moves the odometer on; the screen then
+        // asks the user to check it against the real reading.
+        if let km = kilometresDriven, km > 0 {
+            updated.odometer += Int(km.rounded())
+        }
 
         isSaving = true
         defer { isSaving = false }

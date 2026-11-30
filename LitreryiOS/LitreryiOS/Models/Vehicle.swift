@@ -10,6 +10,11 @@ struct Vehicle: Codable, Identifiable, Hashable, Sendable {
     var color: String = ""
     var registrationNumber: String = ""
     var odometer: Int = 0
+    /// The date printed on the licence disc. Drives the renewal reminders.
+    var licenceExpiry: Date?
+    /// A JPEG the user picked, already downscaled (see ImageDownscaler). Lives only
+    /// in iCloud; the old Cosmos documents never had one, so it isn't in CodingKeys.
+    var photo: Data?
     var logs: [FuelLog] = []
 
     enum CodingKeys: String, CodingKey {
@@ -22,6 +27,7 @@ struct Vehicle: Codable, Identifiable, Hashable, Sendable {
         case color = "Color"
         case registrationNumber = "RegistrationNumber"
         case odometer = "Odometer"
+        case licenceExpiry = "LicenceExpiry"
         case logs = "Logs"
     }
 }

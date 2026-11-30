@@ -111,3 +111,32 @@ struct DecimalInputTests {
         #expect(DecimalInput.isUnreadable("12a"))
     }
 }
+
+@MainActor
+struct OdometerIncrementTests {
+    @Test func fillUpMovesOdometerOnByRoundedKm() async throws {
+        let vehicle = MockVehicleStore.sampleVehicles[1] // odometer 15 400
+        let vm = AddFuelLogViewModel(vehicle: vehicle, store: MockVehicleStore())
+        vm.kilometresText = "421,6"
+        let saved = try #require(await vm.save())
+        #expect(saved.odometer == 15_822)
+    }
+
+    @Test func fillUpWithoutKmLeavesOdometerAlone() async throws {
+        let vehicle = MockVehicleStore.sampleVehicles[1]
+        let vm = AddFuelLogViewModel(vehicle: vehicle, store: MockVehicleStore())
+        vm.litresText = "30"
+        let saved = try #require(await vm.save())
+        #expect(saved.odometer == 15_400)
+    }
+
+    @Test func correctingTheOdometerSavesTheTypedReading() async throws {
+        let store = MockVehicleStore()
+        let vm = VehicleDetailViewModel(vehicle: MockVehicleStore.sampleVehicles[1], store: store)
+        #expect(await vm.correctOdometer(to: "15 910"))
+        #expect(vm.vehicle.odometer == 15_910)
+        #expect(try await store.fetchVehicles().first { $0.id == vm.vehicle.id }?.odometer == 15_910)
+        #expect(await vm.correctOdometer(to: "abc") == false)
+        #expect(vm.errorMessage != nil)
+    }
+}
